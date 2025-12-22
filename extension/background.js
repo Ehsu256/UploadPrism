@@ -37,10 +37,7 @@ async function getUserUid(serverInfo) {
 chrome.contextMenus.onClicked.addListener(async (info, tab) => {
   setIcon('processing');
 
-  // Remove special characters from tab title so it can be used for the media title
-  // Taken from GPT-5 mini
-  const fileTitle = tab.title.replace(/[^\p{L}\p{N}\s]/gu, "");
-
+  const fileTitle = tab.title;
   const albumUid = info.menuItemId;
   const urlResponse = await fetch(info.srcUrl); // Media to upload
   const blob = await urlResponse.blob();
@@ -102,7 +99,6 @@ function setIcon(uploadStatus) {
       chrome.action.setIcon({
         path: 'icons/icon128-processing.png'
       });
-      setIconToDefault(10000);
       break;
     case 'success':
       chrome.action.setIcon({

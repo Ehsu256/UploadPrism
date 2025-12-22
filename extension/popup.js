@@ -1,6 +1,3 @@
-const serverStatusText = document.getElementById('serverStatusText');
-
-
 document.getElementById('serverInfoForm').addEventListener('submit', async (event) => {
   event.preventDefault();
 
@@ -12,6 +9,7 @@ document.getElementById('serverInfoForm').addEventListener('submit', async (even
     serverInfo: { photoprismUrl, authToken },
   });
 
+  const serverStatusText = document.getElementById('serverStatusText');
   serverStatusText.innerHTML = 'Connecting to PhotoPrism...';
 });
 
