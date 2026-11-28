@@ -1,6 +1,10 @@
 # UploadPrism
 Browser extension for uploading images and videos from the internet to your PhotoPrism library via context menu.
 
+## AI usage
+
+The popup UI was made with the help of AI (Github Copilot on its free version). Everything else was coded by hand.
+
 ## How to install
 1. Go to [releases](https://github.com/Ehsu256/UploadPrism/releases)
 2. Download the .rar or .zip file from the latest release
